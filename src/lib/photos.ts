@@ -55,11 +55,11 @@ export const PHOTOS = {
     personas: false,
   },
   sinoptoforo: {
-    src: `${F}sinoptoforo.webp`,
-    srcSm: `${F}sinoptoforo-sm.webp`,
-    width: 1200,
-    height: 900,
-    alt: "Paciente en el sinoptóforo, el equipo con el que se mide y se entrena la visión binocular",
+    src: `${F}sinoptoforo-adulto.webp`,
+    srcSm: `${F}sinoptoforo-adulto-sm.webp`,
+    width: 960,
+    height: 1280,
+    alt: "Paciente adulto mirando por los oculares del sinoptóforo, el equipo con el que se mide y se entrena la visión binocular",
     caption:
       "Sinoptóforo: mide y entrena cómo trabajan juntos los dos ojos",
     personas: true,

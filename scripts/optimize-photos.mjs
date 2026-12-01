@@ -28,7 +28,7 @@ const OUT = new URL("../public/images/fotos/", import.meta.url).pathname;
 /**
  * `crop` recorta ANTES de escalar, para fijar el encuadre (no la relación de
  * aspecto del original). `width` es el ancho de escritorio; `widthSm` el de
- * móvil. `alpha` conserva transparencia (sólo el recorte del sinoptóforo).
+ * móvil. `alpha` conserva transparencia (hoy ninguna foto lo usa).
  */
 const PHOTOS = [
   {
@@ -50,12 +50,12 @@ const PHOTOS = [
     widthSm: 640,
   },
   {
-    // Sinoptóforo: el original ya viene recortado del fondo. Se conserva el
-    // canal alfa para poder flotarlo sobre el crema sin marco.
-    in: "02-sinoptoforo-recorte.png",
-    out: "sinoptoforo",
-    alpha: true,
-    width: 1200,
+    // Sinoptóforo (1-dic-2026). Sustituye al recorte con alfa anterior, que
+    // se retiró del sitio. Vertical 3:4, sin recorte; el original sólo mide
+    // 960 de ancho, así que no se escala hacia arriba.
+    in: "02-sinoptoforo-adulto.png",
+    out: "sinoptoforo-adulto",
+    width: 960,
     widthSm: 640,
   },
   {

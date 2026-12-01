@@ -179,7 +179,7 @@ export function Consultorio() {
             <Foto foto={PHOTOS.salaTerapia} className="aspect-[16/10]" pie="La terapia visual no se hace sentado frente a una pantalla" />
           </Aparece>
           <Aparece retraso={120} className="lg:col-span-4">
-            <Foto foto={PHOTOS.sinoptoforo} className="aspect-[4/3] lg:aspect-auto lg:h-full" pie="Sinoptóforo" />
+            <Foto foto={PHOTOS.sinoptoforo} className="aspect-[4/5] lg:aspect-auto lg:h-full" pie="Sinoptóforo" />
           </Aparece>
         </div>
         {/* En móvil, carrusel horizontal con snap; en escritorio, tres columnas. */}
